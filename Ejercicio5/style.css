@@ -1,0 +1,82 @@
+:root {
+    --blue: #1E90FF;
+    --white: #FFFFFF;
+    --black: #000000;
+    --gray: #f2f2f2;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--gray);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.shopping-cart {
+    background-color: var(--white);
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    width: 320px;
+    opacity: 0;
+    transform: translateY(-30px);
+    animation: fadeIn 1.5s ease-in-out forwards;
+    animation-delay: 1s;
+}
+
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+h2 {
+    margin-bottom: 15px;
+    color: var(--black);
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0 0 15px 0;
+}
+
+ul li {
+    margin: 8px 0;
+    font-size: 16px;
+}
+
+.link {
+    color: var(--blue);
+    text-decoration: none;
+}
+.link:hover {
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.product-img {
+    width: 120px;
+    margin-top: 10px;
+    border-radius: 8px;
+}
+
+.btn-pay {
+    background-color: var(--blue);
+    color: var(--white);
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.btn-pay:hover {
+    background-color: #0a6cd4;
+    transform: scale(1.05);
+}
